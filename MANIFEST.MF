@@ -1,0 +1,5 @@
+Premain-Class: sun.tools.agent.AgentMain
+Agent-Class: sun.tools.agent.AgentMain
+Can-Redefine-Classes: true
+Can-Retransform-Classes: true
+
